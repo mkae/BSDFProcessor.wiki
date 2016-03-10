@@ -1,1 +1,1 @@
-Welcome to the BSDFViewer wiki!
+[Build Instructions](Build Instructions)
