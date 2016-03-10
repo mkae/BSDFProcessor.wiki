@@ -54,8 +54,14 @@ or
 ```
 
 ### Package definitions in [Alexey's MINGW-packages repo](https://github.com/Alexpux/MINGW-packages)
-_There are still no PKGBUILDs for libbsdf and BSDFProcessor._
+_There are still no offical PKGBUILDs for libbsdf and BSDFProcessor._
 
+Create a package description and build if for e.g. 32 bits only:
+```
+$ export MINGW_INSTALLS=mingw32
+$ vim PKGBUILD
+$ makepkg-mingw -sLf
+```
 
 
 ***
