@@ -30,18 +30,27 @@ $ pacman -S OpenSceneGraph
 
 ### On the console:
 ```
-cmake -G"MinGW Makefiles" -DEIGEN3_INCLUDE_DIR=C:\[CORRECT PATH WITHIN MSYS2's DIRECTORY STRUCTURE] -DCMAKE_CXX_FLAGS=-std=c++11 ..
+cmake -G"MinGW Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw32/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11
+```
+or
+```
+cmake -G"MinGW Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw64/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11
 ```
 
+
 ### Using Qt Creator
-If one wants to use Qt Creator, install this as well:
+If one wants to use Qt Creator with Ninja, install this as well:
 ```
 $ pacman -S ninja
 ```
 
-Pass this in Qt Creator to the "Ninja" generator when calling cmake:
+Pass this to Qt Creator's selected generator when calling cmake:
 ```
--DEIGEN3_INCLUDE_DIR=C:\[CORRECT PATH WITHIN MSYS2's DIRECTORY STRUCTURE] -DCMAKE_CXX_FLAGS=-std=c++11 ..
+-DEIGEN3_INCLUDE_DIR=C:/msys32/mingw32/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11
+```
+or
+```
+-DEIGEN3_INCLUDE_DIR=C:/msys64/mingw64/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11
 ```
 
 ### Package definitions in [Alexey's MINGW-packages repo](https://github.com/Alexpux/MINGW-packages)
