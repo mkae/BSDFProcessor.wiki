@@ -22,8 +22,9 @@ _There are still no ports for libbsdf and BSDFProcessor._
 ```
 $ pacman -S base-devel
 $ pacman -S gdb
-$ pacman -S eigen3
-$ pacman -S OpenSceneGraph
+$ ARCH=mingw-w64-i686                # Set ARCH to "mingw-w64-x86_64" for 64 bit!
+$ pacman -S $ARCH-eigen3
+$ pacman -S $ARCH-OpenSceneGraph
 ```
 (The latter actually installs with version 3.5.1 the developer branch of OSG, one should rather use version 3.4.1 as the stable version.)
 
@@ -41,7 +42,7 @@ cmake -G"MinGW Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw64/include/eigen3 -DCMAKE_C
 ### Using Qt Creator
 If one wants to use Qt Creator with Ninja, install this as well:
 ```
-$ pacman -S ninja
+$ pacman -S $ARCH-ninja    # See above for setting the ARCH variable!
 ```
 
 Pass this to Qt Creator's selected generator when calling cmake:
