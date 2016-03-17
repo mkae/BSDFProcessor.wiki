@@ -23,11 +23,11 @@ _There are still no ports for libbsdf and BSDFProcessor._
 $ pacman -S base-devel
 $ pacman -S gdb
 $ ARCH=mingw-w64-i686                # Set ARCH to "mingw-w64-x86_64" for 64 bit!
+$ pacman -S $ARCH-qt-creator
 $ pacman -S $ARCH-eigen3
 $ pacman -S $ARCH-OpenSceneGraph
-$ pacman -S $ARCH-qt-creator
 ```
-(The latter actually installs with version 3.5.1 the developer branch of OSG, one should rather use version 3.4.1 as the stable version.)
+(The latter actually installs with version 3.5.1 the developer branch of OSG, one should rather use version 3.4.0 as the stable version, which can be done by using a local package repository.)
 
 
 ### On the MinGW(32|64) console:
