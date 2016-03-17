@@ -29,7 +29,7 @@ $ pacman -S $ARCH-OpenSceneGraph
 (The latter actually installs with version 3.5.1 the developer branch of OSG, one should rather use version 3.4.1 as the stable version.)
 
 
-### On the console:
+### On the MinGW(32|64) console:
 ```
 cmake -G"MinGW Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw32/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11
 ```
