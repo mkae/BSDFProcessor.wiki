@@ -21,8 +21,8 @@ _There are still no ports for libbsdf and BSDFProcessor._
 ### Prerequisites to install beforehand if one wants to use `Qt Creator`:
 ```
 $ pacman -S base-devel
-$ pacman -S gdb
 $ ARCH=mingw-w64-i686                # Set ARCH to "mingw-w64-x86_64" for 64 bit!
+$ pacman -S $ARCH-gdb
 $ pacman -S $ARCH-qt-creator
 $ pacman -S $ARCH-eigen3
 $ pacman -S $ARCH-OpenSceneGraph
