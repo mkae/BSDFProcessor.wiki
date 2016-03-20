@@ -5,7 +5,7 @@
 
 # Install Instructions for pre-built binaries:
 
-MSYS2:
+MSYS2 (to be installed from its [download page](http://msys2.github.io/)) followed by this on a MSYS console:
 ```
 $ ARCH=mingw-w64-i686                # Set ARCH to "mingw-w64-x86_64" for 64 bit!
 $ pacman -S $ARCH-bsdfprocessor
