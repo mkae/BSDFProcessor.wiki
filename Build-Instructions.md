@@ -32,11 +32,11 @@ $ pacman -S $ARCH-OpenSceneGraph
 
 ### On the MinGW(32|64) console:
 ```
-cmake -G"MinGW Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw32/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11
+cmake -G"MSYS Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw32/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11 ..
 ```
 or
 ```
-cmake -G"MinGW Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw64/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11
+cmake -G"MSYS Makefiles" -DEIGEN3_INCLUDE_DIR=/mingw64/include/eigen3 -DCMAKE_CXX_FLAGS=-std=c++11 ..
 ```
 
 
